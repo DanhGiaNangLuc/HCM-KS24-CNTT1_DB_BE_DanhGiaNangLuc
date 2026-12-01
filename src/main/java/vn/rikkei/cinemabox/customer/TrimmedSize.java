@@ -10,7 +10,6 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
-/** Kiểm tra độ dài chuỗi sau khi cắt khoảng trắng đầu cuối (bỏ qua giá trị null/blank để @NotBlank xử lý riêng). */
 @Documented
 @Constraint(validatedBy = TrimmedSize.Validator.class)
 @Target({ElementType.FIELD, ElementType.RECORD_COMPONENT, ElementType.PARAMETER})

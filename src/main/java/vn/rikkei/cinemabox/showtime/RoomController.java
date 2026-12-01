@@ -15,7 +15,6 @@ public class RoomController {
         this.roomService = roomService;
     }
 
-    /** GET /api/rooms/{id} */
     @GetMapping("/{id}")
     public RoomResponse getById(@PathVariable Long id) {
         return roomService.getById(id);

@@ -5,7 +5,6 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
-/** DTO đầu vào tạo khách hàng. */
 public record CreateCustomerRequest(
         @NotBlank(message = "Họ tên không được để trống")
         @TrimmedSize(min = 2, max = 80, message = "Họ tên phải từ 2 đến 80 ký tự sau khi bỏ khoảng trắng đầu cuối")
